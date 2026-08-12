@@ -1,0 +1,10 @@
+*.exe
+*.o
+*.obj
+data.txt
+
+.vscode/
+.idea/
+
+.DS_Store
+Thumbs.db
